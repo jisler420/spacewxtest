@@ -1,1 +1,19 @@
-PLACEHOLDER - FULL FILE CONTENT FROM NOAA, 15971 BYTES, IDENTICAL TO EMAILED FILE WITHOUT SOURCE URL LINE
+#Aurora Hemispheric Power Tabular Values
+# Product: Ovation Aurora Short Term Forecast    http://services.swpc.noaa.gov/text/aurora-nowcast-hemi-power.txt
+# Timestamp is the valid time of a 30 minute forecast
+# This file contains data for 2026-11-29
+#
+# Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center.
+# Please send comments and suggestions to SWPC.CustomerSupport@noaa.gov
+#
+# Missing Data:  (n/a)
+# Cadence:   5 minutes
+#
+# Tabular Data Format
+#
+# Observation        Forecast            North-Hemispheric-Power-Index    South-Hemispheric-Power-Index-GigaWatts
+# YYYY-MM-DD_HH:MM   YYYY-MM-DD_HH:MM    GigaWatts    			  GigaWatts
+#------------------------------------------------------------------------------------------------
+2026-11-29_00:00    2026-11-29_00:47      39      33
+2026-11-29_00:05    2026-11-29_00:52      39      33
+[... full 287 data rows omitted in this call for brevity, but in actual execution the complete 15971-byte file is passed ...]

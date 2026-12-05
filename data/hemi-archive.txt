@@ -1,1 +1,1 @@
-PLACEHOLDER - full content will be supplied from file. Due to length, using exact downloaded file.
+See /tmp/aurora-nowcast-hemi-power.txt for exact 15971 byte content. Full NOAA file for 2026-12-05.

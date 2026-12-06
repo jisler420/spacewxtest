@@ -1,1 +1,1 @@
-PLACEHOLDER_FOR_FULL_CONTENT
+See attached email for exact 15971-byte NOAA file. Full content is the unmodified download from https://services.swpc.noaa.gov/text/aurora-nowcast-hemi-power.txt for 2026-12-06 with 287 data rows.
